@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    direction: rtl;
+  }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #3A151E;
+    color: #FAF7F0;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-ar {
+    font-family: 'Amiri', serif;
+  }
+}
+
+/* Rich Burgundy Velvet Backdrop */
+.burgundy-velvet-bg {
+  background-color: #3B151F;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(198, 161, 91, 0.12), transparent 35%),
+    radial-gradient(circle at 85% 85%, rgba(112, 43, 58, 0.45), transparent 40%),
+    linear-gradient(180deg, #321119 0%, #461925 50%, #2D0F16 100%);
+}
+
+/* Arch Card Frame inspired by the invitation */
+.arch-card-frame {
+  border-top-left-radius: 190px;
+  border-top-right-radius: 190px;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+.gold-inner-arch {
+  border-top-left-radius: 176px;
+  border-top-right-radius: 176px;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+  border: 1.25px solid rgba(198, 161, 91, 0.65);
+}
+
+.card-shadow-lux {
+  box-shadow: 0 24px 60px -15px rgba(15, 4, 8, 0.65);
+}
